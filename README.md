@@ -60,6 +60,20 @@ Utilizo Git, GitHub e Tailwind CSS também com apoio de inteligência artificial
 
 ## 🚀 Projetos selecionados
 
+### Python Lab
+
+Laboratório de projetos práticos em Python, voltado à automação, análise de dados e resolução de problemas.
+
+**Primeiro projeto:** Analisador de frequência escolar.
+
+- Manipulação de arquivos CSV.
+- Validação e processamento de dados.
+- Testes unitários automatizados.
+- Integração contínua com GitHub Actions.
+
+[![Acessar projeto](https://img.shields.io/badge/Acessar_projeto-294638?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yolearagao/python-lab)
+
+
 ### Presença em Foco
 
 Plataforma web de acompanhamento da frequência escolar e gestão de informações educacionais.
