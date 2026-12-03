@@ -1,11 +1,8 @@
 
 <div align="center">
 
-# Yole Aragão
+![Yole Aragão - Tecnologia, Educação e Inovação](./banner.png)
 
-### Tecnologia • Educação • Inovação
-
-*Transformando conhecimento em soluções.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-294638?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yole-aragao-martins-de-melo)
 
