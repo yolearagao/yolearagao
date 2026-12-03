@@ -74,6 +74,23 @@ Laboratório de projetos práticos em Python, voltado à automação, análise d
 [![Acessar projeto](https://img.shields.io/badge/Acessar_projeto-294638?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yolearagao/python-lab)
 
 
+### Smart Finance
+
+Aplicação web demonstrativa de gestão financeira pessoal, com foco em organização, visualização de dados e experiência do usuário.
+
+- Controle de receitas e despesas.
+- Indicadores e gráficos financeiros.
+- Persistência de dados com LocalStorage.
+- Exportação de registros em CSV.
+- Interface responsiva.
+
+**Tecnologias:** HTML5, CSS3 e JavaScript.
+
+[![Demonstração Online](https://img.shields.io/badge/Demonstração_Online-294638?style=for-the-badge)](https://yolearagao.github.io/smart-finance/)
+[![Código Fonte](https://img.shields.io/badge/Código_Fonte-69513E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yolearagao/smart-finance)
+
+
+
 ### Presença em Foco
 
 Plataforma web de acompanhamento da frequência escolar e gestão de informações educacionais.
